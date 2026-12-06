@@ -5,8 +5,9 @@ Dark navy style that matches the Facebook cover (navy, yellow phone pill, white 
 import (from China, per the owner's bio), plastic manufacturing / injection moulding,
 wholesale and bulk supply, Surat Gujarat, phone number. The moulding steps are the general process.
 
-Usage: python3 -I scripts/make_brand.py <out_dir> <date YYYY-MM-DD>
-Writes <date>-about-1..5.jpg, <date>-mould-1..6.jpg and <date>-order-1.jpg
+Usage: python3 -I scripts/make_brand.py <out_dir> <date YYYY-MM-DD> [work]
+"work" builds only the owner-photo carousel <date>-work-1..4.jpg (needs posts/<date>-owner-*.jpg).
+Otherwise writes <date>-about-1..5.jpg, <date>-mould-1..6.jpg and <date>-order-1.jpg
 """
 import json
 import os
@@ -358,10 +359,85 @@ def order(date, outdir):
     save(c, f"{date}-order-1.jpg", outdir)
 
 
+def chips(c, items, x0, y0, cols, cw, ch=70, gap=12, size=28):
+    """Rounded glass chips with a yellow number disc: items = [(num_or_icon_text, label)]."""
+    d = ImageDraw.Draw(c)
+    for i, (num, label) in enumerate(items):
+        r, col = divmod(i, cols)
+        x = x0 + col * (cw + gap)
+        y = y0 + r * (ch + gap)
+        card(c, [x, y, x + cw, y + ch], radius=ch // 2, alpha=30)
+        d = ImageDraw.Draw(c)
+        rr = ch // 2 - 8
+        d.ellipse([x + 8, y + 8, x + 8 + 2 * rr, y + 8 + 2 * rr], fill=YEL)
+        d.text((x + 8 + rr, y + 8 + rr + 1), num, font=font("ExtraBold", 30), fill=NAVY, anchor="mm")
+        f = font("SemiBold", size)
+        s = size
+        while f.getlength(label) > cw - 2 * rr - 40 and s > 20:
+            s -= 1
+            f = font("SemiBold", s)
+        d.text((x + 8 + 2 * rr + 16, y + ch // 2 + 1), label, font=f, fill=WHITE, anchor="lm")
+
+
+def work(date, outdir):
+    """Owner-supplied 'our work' infographics, framed in the brand style (content unchanged)."""
+    floor = load("2026-12-06-owner-factory-floor.jpg")
+    proc = load("2026-12-06-owner-moulding-process.jpg")
+    lunch = load("2026-12-06-owner-lunchbox-parts.jpg")
+    N = 4
+
+    # 1 cover
+    c = page(1, N, "OUR WORK")
+    d = ImageDraw.Draw(c)
+    y = title(d, (60, 200), [("Factory Ke Andar", WHITE), ("Hamara Kaam", YEL)], 960, size=100)
+    pill(c, (60, y + 14), "Moulding  \u2022  Assembly  \u2022  Packing", font("SemiBold", 28), (255, 255, 255, 34), WHITE, h=60, outline=(140, 207, 238))
+    frame(c, floor, (60, 560, 1020, 1100))
+    d = ImageDraw.Draw(c)
+    d.text((W // 2, 1138), "Swipe karke dekhiye   \u2192", font=font("SemiBold", 28), fill=SOFT, anchor="ma")
+    footer(c)
+    save(c, f"{date}-work-1.jpg", outdir)
+
+    # 2 process
+    c = page(2, N, "OUR WORK")
+    d = ImageDraw.Draw(c)
+    title(d, (60, 190), [("Injection Moulding", WHITE), ("Process: 6 Steps", YEL)], 960, size=88)
+    frame(c, proc, (36, 410, 1044, 977), radius=28)
+    chips(c, [("1", "Raw Material"), ("2", "Melting"), ("3", "Injection"),
+              ("4", "Cooling"), ("5", "Ejection"), ("6", "Inspection & Packing")],
+          36, 1008, 3, 328, ch=70, gap=12, size=27)
+    footer(c)
+    save(c, f"{date}-work-2.jpg", outdir)
+
+    # 3 lunch box parts
+    c = page(3, N, "OUR WORK")
+    d = ImageDraw.Draw(c)
+    title(d, (60, 190), [("Lunch Box Kaise", WHITE), ("Banta Hai?", YEL)], 960, size=88)
+    frame(c, lunch, (36, 410, 1044, 977), radius=28)
+    chips(c, [("1", "Lid  \u2022  Transparent"), ("2", "Base  \u2022  Black"),
+              ("3", "Clips  \u2022  6 pcs, Yellow"), ("4", "Final  \u2022  Assembled Lunch Box")],
+          36, 1008, 2, 498, ch=70, gap=12, size=28)
+    footer(c)
+    save(c, f"{date}-work-3.jpg", outdir)
+
+    # 4 call to action
+    c = page(4, N, "OUR WORK")
+    d = ImageDraw.Draw(c)
+    y = title(d, (W // 2, 200), [("Plastic Products", WHITE), ("Chahiye?", YEL)], 940, size=100, anchor="m")
+    para(d, (W // 2, y + 10), "Bulk order ya enquiry ke liye call karein ya DM karein.", font("SemiBold", 34), SOFT, 900, 46, anchor="m")
+    frame(c, floor.crop((600, 200, 1672, 761)), (60, 600, 1020, 1100))
+    d = ImageDraw.Draw(c)
+    d.text((W // 2, 1134), "Hellow Export  \u2022  Import  \u2022  Manufacture  \u2022  Wholesale", font=font("SemiBold", 25), fill=SOFT, anchor="ma")
+    footer(c)
+    save(c, f"{date}-work-4.jpg", outdir)
+
+
 if __name__ == "__main__":
     outdir = sys.argv[1]
     date = sys.argv[2]
     os.makedirs(outdir, exist_ok=True)
+    if len(sys.argv) > 3 and sys.argv[3] == "work":
+        work(date, outdir)
+        sys.exit(0)
     about(date, outdir)
     mould(date, outdir)
     order(date, outdir)
