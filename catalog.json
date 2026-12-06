@@ -6,7 +6,8 @@
   "cta_label": "CALL FOR WHOLESALE ENQUIRY",
   "instagram_account_id": "17841472735873977",
   "metricool_blog_id": "8614036",
-  "image_base_url": "https://raw.githubusercontent.com/hellowexport/hello-export-posts/main/"
+  "image_base_url": "https://raw.githubusercontent.com/hellowexport/hello-export-posts/main/",
+  "location": "Surat, Gujarat"
  },
  "rules": [
   "Write captions in Hinglish (Roman script), friendly and professional, one clear call to action.",
@@ -79,6 +80,658 @@
    ]
   },
   {
+   "id": "penguin-toothbrush-holder",
+   "display_name": "Cute Penguin Toothbrush Holder",
+   "ready": true,
+   "poster": {
+    "accent": [
+     232,
+     92,
+     124
+    ],
+    "kicker": "Bathroom Organizer",
+    "title": [
+     "Cute Penguin",
+     "Toothbrush",
+     "Holder"
+    ],
+    "title_col": [
+     0,
+     1,
+     0
+    ],
+    "sub": "Keep Your Bathroom Neat & Organized",
+    "features": [
+     {
+      "icon": "drain",
+      "title": "Self-draining design",
+      "text": "Hollow bottom keeps\nwater dry & clean."
+     },
+     {
+      "icon": "shield",
+      "title": "Premium quality",
+      "text": "Durable, sturdy &\nlong lasting."
+     },
+     {
+      "icon": "leaf",
+      "title": "BPA free material",
+      "text": "Safe, non-toxic &\neco-friendly."
+     },
+     {
+      "icon": "tools",
+      "title": "Easy to install",
+      "text": "Strong adhesive backing.\nNo drilling, no damage."
+     },
+     {
+      "icon": "grid",
+      "title": "Multi-purpose",
+      "text": "Perfect for toothbrush,\npaste, combs & more."
+     }
+    ],
+    "feat_w": 330,
+    "hero": "products/cutouts/penguin-holder.png",
+    "hero_box": [
+     500,
+     370,
+     1060,
+     930
+    ],
+    "badge": [
+     "CLEAN TEETH",
+     "HAPPY SMILE"
+    ],
+    "swatches": [
+     {
+      "label": "Black",
+      "rgb": [
+       30,
+       30,
+       34
+      ]
+     },
+     {
+      "label": "Blue",
+      "rgb": [
+       96,
+       160,
+       226
+      ]
+     },
+     {
+      "label": "Pink",
+      "rgb": [
+       240,
+       140,
+       120
+      ]
+     }
+    ],
+    "swatch_y": 950
+   },
+   "moq": null,
+   "facts": [
+    "Wall-mounted penguin-shaped holder with a white belly pocket",
+    "Colours: Black, Blue, Pink",
+    "Features as given by the owner (reference poster): self-draining hollow bottom, strong adhesive backing, no drilling; holds toothbrush, paste, combs and more; BPA free material; premium quality"
+   ],
+   "posted": []
+  },
+  {
+   "id": "steel-lunch-box",
+   "display_name": "Stainless Steel Lunch Box",
+   "ready": true,
+   "photo": "products/white/steel-lunch-box.jpg",
+   "crop": [
+    0,
+    135,
+    700,
+    865
+   ],
+   "eyebrow": "3 COMPARTMENTS  •  CLIP LOCK",
+   "line1": "Steel Tray",
+   "line2": "Lunch Box",
+   "chips": [
+    {
+     "label": "Yellow Clips",
+     "dot": [
+      240,
+      190,
+      30
+     ]
+    },
+    {
+     "label": "Navy Blue",
+     "dot": [
+      25,
+      45,
+      95
+     ]
+    }
+   ],
+   "moq": null,
+   "facts": [
+    "Lunch box with 3 compartments",
+    "Steel food tray inside",
+    "Clear lid",
+    "Yellow clip locks around the lid",
+    "Navy blue body",
+    "Claims given by the owner (reference poster): premium stainless steel, food grade and safe, leak proof design, easy to carry, easy to clean, perfect for school, office and travel"
+   ],
+   "posted": [],
+   "white_bg": true,
+   "align": "left",
+   "notes": [
+    "3 Compartment\nSteel Tray",
+    "Clear Lid with\nClip Lock",
+    "Navy Blue Body"
+   ],
+   "photo_note": "Cutout from the owner's reference photo. The box touches the left edge of that photo, so the post shows it bleeding off the left side. A full-view photo would look even better.",
+   "poster": {
+    "accent": [
+     30,
+     70,
+     150
+    ],
+    "kicker": "Eat Healthy  •  Live Healthy",
+    "title": [
+     "Stainless Steel",
+     "Lunch Box"
+    ],
+    "title_col": [
+     0,
+     1
+    ],
+    "title_w": 560,
+    "sub": "Perfect for School, Office & Travel",
+    "features": [
+     {
+      "icon": "shield",
+      "title": "Premium stainless steel",
+      "text": "Steel food tray\ninside the box."
+     },
+     {
+      "icon": "cutlery",
+      "title": "Food grade & safe",
+      "text": "Made for everyday\nfood use."
+     },
+     {
+      "icon": "drop",
+      "title": "Leak proof design",
+      "text": "Clear lid with clip\nlocks on all sides."
+     },
+     {
+      "icon": "bag",
+      "title": "Easy to carry",
+      "text": "Compact box for\nschool and office."
+     },
+     {
+      "icon": "sparkle",
+      "title": "Easy to clean",
+      "text": "Smooth steel tray,\nwipes clean fast."
+     }
+    ],
+    "feat_w": 330,
+    "hero": "products/cutouts/steel-lunch-box.png",
+    "hero_box": [
+     440,
+     400,
+     1070,
+     940
+    ],
+    "badge": [
+     "3 PART",
+     "TRAY"
+    ],
+    "badge_xy": [
+     965,
+     232
+    ],
+    "sparkles": [
+     [
+      1050,
+      440,
+      16
+     ],
+     [
+      470,
+      960,
+      10
+     ],
+     [
+      1010,
+      800,
+      9
+     ]
+    ]
+   }
+  },
+  {
+   "id": "jaysuing-super-glue",
+   "display_name": "Jaysuing Universal Super Glue",
+   "ready": true,
+   "photo": "products/white/jaysuing-super-glue.jpg",
+   "crop": [
+    70,
+    130,
+    730,
+    1190
+   ],
+   "eyebrow": "JAYSUING BRAND",
+   "line1": "Universal",
+   "line2": "Super Glue",
+   "chips": [
+    {
+     "label": "Squeeze Bottle"
+    },
+    {
+     "label": "Green & White Box"
+    }
+   ],
+   "moq": null,
+   "facts": [
+    "Brand: Jaysuing",
+    "Printed on the box: Universal Super Glue, Fast Adhesion, Strong Adhesion, Multipurpose",
+    "Comes in a small squeeze bottle with a pointed nozzle, packed in a green and white box",
+    "Claims given by the owner (reference poster): fast adhesion, strong and durable, multipurpose, clear and transparent finish; net content 20g; works on ceramic, leather, metal, glass, plastic and more"
+   ],
+   "posted": [],
+   "white_bg": true,
+   "align": "pad",
+   "notes": [
+    "Fast Adhesion",
+    "Strong Adhesion",
+    "Multipurpose"
+   ],
+   "poster": {
+    "accent": [
+     22,
+     138,
+     62
+    ],
+    "kicker": "Jaysuing Brand",
+    "title": [
+     "Universal",
+     "Super Glue"
+    ],
+    "title_col": [
+     0,
+     1
+    ],
+    "title_w": 520,
+    "sub": "Strong Bond. Every Time.",
+    "features": [
+     {
+      "icon": "bolt",
+      "title": "Fast adhesion",
+      "text": "Bonds in seconds."
+     },
+     {
+      "icon": "shield",
+      "title": "Strong & durable",
+      "text": "Long-lasting hold."
+     },
+     {
+      "icon": "check",
+      "title": "Multipurpose",
+      "text": "Works on multiple\nsurfaces."
+     },
+     {
+      "icon": "drop",
+      "title": "Clear & transparent",
+      "text": "Clean finish."
+     }
+    ],
+    "feat_w": 330,
+    "hero": "products/cutouts/jaysuing-super-glue.png",
+    "hero_box": [
+     520,
+     345,
+     1040,
+     965
+    ],
+    "badge": [
+     "FAST",
+     "ACTION"
+    ],
+    "swatches": [
+     {
+      "label": "Net content: 20g"
+     }
+    ],
+    "swatch_y": 980,
+    "badge_xy": [
+     965,
+     232
+    ],
+    "perfect_for": {
+     "label": "Perfect for",
+     "items": [
+      "Ceramic",
+      "Leather",
+      "Metal",
+      "Glass",
+      "Plastic",
+      "& more"
+     ],
+     "y": 1050,
+     "w": 640
+    }
+   }
+  },
+  {
+   "id": "portable-bidet",
+   "display_name": "Portable Bidet (500 ML)",
+   "ready": true,
+   "poster": {
+    "accent": [
+     16,
+     160,
+     138
+    ],
+    "kicker": "Personal Hygiene Care",
+    "title": [
+     "Portable",
+     "Bidet"
+    ],
+    "title_col": [
+     0,
+     1
+    ],
+    "title_w": 540,
+    "sub": "Clean Wherever You Go!",
+    "features": [
+     {
+      "icon": "drop",
+      "title": "500 ML capacity",
+      "text": "Handy size for travel\nand daily use."
+     },
+     {
+      "icon": "sparkle",
+      "title": "Two nozzles",
+      "text": "Spare nozzle cap\nincluded."
+     },
+     {
+      "icon": "bag",
+      "title": "Travel pouch",
+      "text": "Drawstring pouch\nincluded."
+     },
+     {
+      "icon": "grid",
+      "title": "Ribbed body",
+      "text": "Textured sides for\na better grip."
+     }
+    ],
+    "feat_w": 330,
+    "hero": "products/cutouts/portable-bidet.png",
+    "hero_box": [
+     500,
+     360,
+     1060,
+     960
+    ],
+    "badge": [
+     "500 ML",
+     "PORTABLE"
+    ],
+    "badge_xy": [
+     965,
+     232
+    ]
+   },
+   "moq": null,
+   "facts": [
+    "Portable bidet bottle, 500 ML (printed on the box), teal ribbed body with a long white nozzle",
+    "Box says: Personal Hygiene Care, Two nozzle! Clean Wherever You Go!",
+    "Comes with a spare nozzle cap and a grey drawstring pouch (both shown in the photo)"
+   ],
+   "posted": []
+  },
+  {
+   "id": "whale-soap-holder",
+   "display_name": "Whale Soap Holder",
+   "ready": true,
+   "poster": {
+    "accent": [
+     30,
+     138,
+     190
+    ],
+    "kicker": "Bathroom Storage",
+    "title": [
+     "Whale Shape",
+     "Soap Holder"
+    ],
+    "title_col": [
+     0,
+     1
+    ],
+    "title_w": 560,
+    "sub": "Keep Your Soap Tidy",
+    "features": [
+     {
+      "icon": "heart",
+      "title": "Cute whale design",
+      "text": "A fun shape that\nbrightens the bathroom."
+     },
+     {
+      "icon": "drain",
+      "title": "Drain holes",
+      "text": "Holes in the tray let\nwater drain away."
+     },
+     {
+      "icon": "layers",
+      "title": "Wall mounted",
+      "text": "Sits on the wall, saves\nbasin and shelf space."
+     },
+     {
+      "icon": "sparkle",
+      "title": "4 colours",
+      "text": "Teal, Peach, White\nand Blue."
+     }
+    ],
+    "feat_w": 330,
+    "hero": "products/cutouts/whale-soap-holder.png",
+    "hero_box": [
+     540,
+     330,
+     1050,
+     975
+    ],
+    "badge": [
+     "WALL",
+     "MOUNTED"
+    ],
+    "badge_xy": [
+     965,
+     232
+    ],
+    "swatches": [
+     {
+      "label": "Teal",
+      "rgb": [
+       38,
+       92,
+       106
+      ]
+     },
+     {
+      "label": "Peach",
+      "rgb": [
+       240,
+       190,
+       160
+      ]
+     },
+     {
+      "label": "White",
+      "rgb": [
+       240,
+       240,
+       240
+      ]
+     },
+     {
+      "label": "Blue",
+      "rgb": [
+       140,
+       190,
+       205
+      ]
+     }
+    ],
+    "swatch_y": 990
+   },
+   "moq": null,
+   "facts": [
+    "Whale-shaped wall soap holder with a wavy-edged tray",
+    "Colours seen in the photo: dark teal, peach, white, light blue",
+    "The light-blue one has three drain holes in the tray",
+    "Features shown on the poster: cute whale design, drain holes, wall mounted, 4 colours"
+   ],
+   "posted": []
+  },
+  {
+   "id": "bathroom-shelf-soap-dish",
+   "display_name": "Bathroom Wall Shelf & Soap Dish",
+   "ready": true,
+   "poster": {
+    "accent": [
+     64,
+     104,
+     196
+    ],
+    "kicker": "Bathroom Storage",
+    "title": [
+     "Bathroom Wall",
+     "Shelf & Soap Dish"
+    ],
+    "title_col": [
+     0,
+     1
+    ],
+    "title_w": 560,
+    "sub": "Neat, Clean & Organised",
+    "features": [
+     {
+      "icon": "layers",
+      "title": "Roomy wall racks",
+      "text": "Holds shampoo, lotion\nand bottles."
+     },
+     {
+      "icon": "drain",
+      "title": "Slotted base",
+      "text": "Open slots help water\ndrain away."
+     },
+     {
+      "icon": "tools",
+      "title": "Adhesive backing",
+      "text": "Soap dishes come with a\nclear adhesive pad."
+     },
+     {
+      "icon": "sparkle",
+      "title": "Clean white look",
+      "text": "Simple white finish\nfor any bathroom."
+     }
+    ],
+    "feat_w": 330,
+    "hero": "products/cutouts/bathroom-shelf-soap-dish.png",
+    "hero_box": [
+     470,
+     410,
+     1065,
+     1000
+    ],
+    "badge": [
+     "WALL",
+     "MOUNTED"
+    ],
+    "badge_xy": [
+     965,
+     232
+    ]
+   },
+   "moq": null,
+   "facts": [
+    "White plastic wall racks with slotted base and two white soap dishes, shown in one photo",
+    "Soap dishes have a clear adhesive backing pad (visible in the photo)",
+    "Sample bottles in the photo are not part of the product; brand names on them were removed"
+   ],
+   "posted": []
+  },
+  {
+   "id": "lotus-soap-dish",
+   "display_name": "Lotus Dual Layer Soap Dish",
+   "ready": true,
+   "poster": {
+    "accent": [
+     128,
+     84,
+     190
+    ],
+    "kicker": "Smart Storage",
+    "title": [
+     "Lotus Flower",
+     "Soap Dish"
+    ],
+    "title_col": [
+     0,
+     1
+    ],
+    "title_w": 560,
+    "sub": "Keep Your Soap Dry, Your Space Stylish",
+    "features": [
+     {
+      "icon": "layers",
+      "title": "Dual layer design",
+      "text": "Extra space for soap,\nsponge or more."
+     },
+     {
+      "icon": "drain",
+      "title": "Drainage system",
+      "text": "Hollow design keeps\nsoap dry & clean."
+     },
+     {
+      "icon": "shield",
+      "title": "Waterproof & durable",
+      "text": "Premium quality plastic.\nRust-free & long lasting."
+     },
+     {
+      "icon": "tools",
+      "title": "Easy installation",
+      "text": "Strong adhesive backing.\nNo drilling, no damage."
+     },
+     {
+      "icon": "sparkle",
+      "title": "Neat & stylish",
+      "text": "Adds a modern touch\nto any bathroom."
+     }
+    ],
+    "feat_w": 330,
+    "hero": "products/cutouts/lotus-soap-dish.png",
+    "hero_box": [
+     540,
+     330,
+     1050,
+     1000
+    ],
+    "badge": [
+     "DRY SOAP",
+     "CLEAN SOAP",
+     "HAPPY YOU"
+    ],
+    "badge_xy": [
+     965,
+     232
+    ]
+   },
+   "moq": null,
+   "facts": [
+    "Two-layer lotus-flower soap dish in purple on a wall hook with adhesive pad",
+    "Features as given by the owner (reference poster): dual layer, hollow drainage design, waterproof premium plastic, adhesive backing with no drilling, modern look"
+   ],
+   "posted": []
+  },
+  {
    "id": "puzzle-ball-toy",
    "display_name": "Colourful Puzzle Ball Toy",
    "ready": true,
@@ -126,94 +779,6 @@
     "Three colour combinations: Yellow/Red, Green/Blue, Blue/Green"
    ],
    "posted": []
-  },
-  {
-   "id": "steel-lunch-box",
-   "display_name": "Steel Tray Lunch Box",
-   "ready": true,
-   "photo": "products/white/steel-lunch-box.jpg",
-   "crop": [
-    0,
-    135,
-    700,
-    865
-   ],
-   "eyebrow": "3 COMPARTMENTS  •  CLIP LOCK",
-   "line1": "Steel Tray",
-   "line2": "Lunch Box",
-   "chips": [
-    {
-     "label": "Yellow Clips",
-     "dot": [
-      240,
-      190,
-      30
-     ]
-    },
-    {
-     "label": "Navy Blue",
-     "dot": [
-      25,
-      45,
-      95
-     ]
-    }
-   ],
-   "moq": null,
-   "facts": [
-    "Lunch box with 3 compartments",
-    "Steel food tray inside",
-    "Clear lid",
-    "Yellow clip locks around the lid",
-    "Navy blue body",
-    "OK TESTED sticker on the tray"
-   ],
-   "posted": [],
-   "white_bg": true,
-   "align": "left",
-   "notes": [
-    "3 Compartment\nSteel Tray",
-    "Clear Lid with\nClip Lock",
-    "Navy Blue Body"
-   ],
-   "photo_note": "Cutout from the owner's reference photo. The box touches the left edge of that photo, so the post shows it bleeding off the left side. A full-view photo would look even better."
-  },
-  {
-   "id": "jaysuing-super-glue",
-   "display_name": "Jaysuing Universal Super Glue",
-   "ready": true,
-   "photo": "products/white/jaysuing-super-glue.jpg",
-   "crop": [
-    70,
-    130,
-    730,
-    1190
-   ],
-   "eyebrow": "JAYSUING BRAND",
-   "line1": "Universal",
-   "line2": "Super Glue",
-   "chips": [
-    {
-     "label": "Squeeze Bottle"
-    },
-    {
-     "label": "Green & White Box"
-    }
-   ],
-   "moq": null,
-   "facts": [
-    "Brand: Jaysuing",
-    "Printed on the box: Universal Super Glue, Fast Adhesion, Strong Adhesion, Multipurpose",
-    "Comes in a small squeeze bottle with a pointed nozzle, packed in a green and white box"
-   ],
-   "posted": [],
-   "white_bg": true,
-   "align": "pad",
-   "notes": [
-    "Fast Adhesion",
-    "Strong Adhesion",
-    "Multipurpose"
-   ]
   },
   {
    "id": "clear-cup-with-bulb",

@@ -72,3 +72,6 @@ cv2.imwrite(out_white, white_img, [cv2.IMWRITE_JPEG_QUALITY, 95])
 cv2.imwrite(out_check, on_colour(rb, alpha), [cv2.IMWRITE_JPEG_QUALITY, 92])
 ys, xs = np.where(rm > 0)
 print("mask bbox", xs.min(), ys.min(), xs.max(), ys.max())
+if len(sys.argv) > 5:  # transparent cutout for the feature posters
+    rgba = np.dstack([rb, (alpha * 255).astype(np.uint8)])[ys.min():ys.max() + 1, xs.min():xs.max() + 1]
+    cv2.imwrite(sys.argv[5], rgba)

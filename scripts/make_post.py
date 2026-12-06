@@ -203,5 +203,11 @@ if __name__ == "__main__":
         cat = json.load(fh)
     prod = next(x for x in cat["products"] if x["id"] == pid)
     out = os.path.join(BASE, "posts", f"{day}-{pid}.jpg")
-    size = build(prod, cat["brand"], out)
+    if prod.get("poster"):
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from make_poster import build_poster
+
+        size = build_poster(prod, cat["brand"], out)
+    else:
+        size = build(prod, cat["brand"], out)
     print(out, size, os.path.getsize(out), "bytes")
