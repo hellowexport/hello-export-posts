@@ -60,6 +60,24 @@ def rounded_mask(size, r):
     return m
 
 
+def draw_notes(d, notes, x0, x1, y0, y1):
+    """Feature call-outs on the white panel: teal tick box + navy text (use \\n for a second line)."""
+    f_n = font("Bold", 34)
+    lh = 42
+    heights = [44 + (len(t.split("\n")) - 1) * lh if len(t.split("\n")) > 1 else 44 for t in notes]
+    gap = 58
+    total = sum(heights) + gap * (len(notes) - 1)
+    y = y0 + ((y1 - y0) - total) // 2
+    for i, (t, hh) in enumerate(zip(notes, heights)):
+        d.rounded_rectangle([x0, y, x0 + 44, y + 44], radius=12, fill=TEAL)
+        d.line([(x0 + 11, y + 23), (x0 + 19, y + 31), (x0 + 33, y + 14)], fill=WHITE, width=5, joint="curve")
+        for j, line in enumerate(t.split("\n")):
+            d.text((x0 + 64, y + 2 + j * lh), line, font=f_n, fill=NAVY)
+        y += hh + gap
+        if i < len(notes) - 1:
+            d.line([(x0, y - gap // 2), (x1, y - gap // 2)], fill=(222, 230, 240), width=2)
+
+
 def build(p, brand, out):
     canvas = Image.new("RGB", (W, H), WHITE)
     d = ImageDraw.Draw(canvas)
@@ -87,12 +105,18 @@ def build(p, brand, out):
     canvas.paste(bg, (0, PY0))
 
     if p.get("white_bg"):
-        # photo already has a clean white background: use a clean white panel, no frame and no blur
+        # product already cut out onto clean white: use a clean white panel, no frame and no blur
         canvas.paste(Image.new("RGB", (W, PH), WHITE), (0, PY0))
-        sc = min(1000 / src.width, 640 / src.height)
+        notes = p.get("notes") or []
+        align = p.get("align", "center")
+        max_w = 1000 if not notes else (680 if align == "left" else 520)
+        sc = min(max_w / src.width, 640 / src.height)
         iw, ih = int(src.width * sc), int(src.height * sc)
-        canvas.paste(src.resize((iw, ih), Image.LANCZOS), ((W - iw) // 2, PY0 + (PH - ih) // 2))
+        px0 = (W - iw) // 2 if not notes and align == "center" else (0 if align == "left" else 70)
+        canvas.paste(src.resize((iw, ih), Image.LANCZOS), (px0, PY0 + (PH - ih) // 2))
         ImageDraw.Draw(canvas).line([(0, PY0), (W, PY0)], fill=(214, 224, 236), width=2)
+        if notes:
+            draw_notes(ImageDraw.Draw(canvas), notes, px0 + iw + 50, W - 50, PY0, PY1)
     else:
         ph_h = 646
         ph_w = int(src.width * ph_h / src.height)
