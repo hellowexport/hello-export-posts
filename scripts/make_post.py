@@ -1,5 +1,16 @@
-from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageChops
+"""Hellow Export post generator.
+
+Usage:  python3 -I scripts/make_post.py <product_id> [YYYY-MM-DD]
+
+Reads catalog.json (next to the scripts folder), builds a 1080x1350 JPEG into posts/<date>-<product_id>.jpg
+and prints the path. All text comes from catalog.json, so nothing is invented here.
+"""
+import json
+import os
 import sys
+from datetime import date
+
+from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
 W, H = 1080, 1350
 NAVY = (14, 42, 71)
@@ -9,6 +20,7 @@ TEAL = (3, 134, 186)
 SKY = (140, 207, 238)
 WHITE = (255, 255, 255)
 FDIR = "/usr/share/fonts/opentype/inter/"
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 def font(weight, size):
@@ -48,14 +60,13 @@ def rounded_mask(size, r):
     return m
 
 
-def build(photo_path, crop, logo_path, out, eyebrow, line1, line2, colours, moq, cta_label, phone, handle):
+def build(p, brand, out):
     canvas = Image.new("RGB", (W, H), WHITE)
     d = ImageDraw.Draw(canvas)
 
     # ---------- header ----------
-    logo = Image.open(logo_path).convert("RGB")
-    bbox = ImageChops.difference(logo, Image.new("RGB", logo.size, WHITE)).getbbox()
-    l, t, r, b = bbox
+    logo = Image.open(os.path.join(BASE, "brand", "hellow-export-logo.jpg")).convert("RGB")
+    l, t, r, b = ImageChops.difference(logo, Image.new("RGB", logo.size, WHITE)).getbbox()
     logo = logo.crop((max(l - 6, 0), max(t - 6, 0), min(r + 6, logo.width), min(b + 6, logo.height)))
     lh = 150
     logo = logo.resize((int(logo.width * lh / logo.height), lh), Image.LANCZOS)
@@ -67,27 +78,26 @@ def build(photo_path, crop, logo_path, out, eyebrow, line1, line2, colours, moq,
     # ---------- photo panel ----------
     PY0, PY1 = 170, 860
     PH = PY1 - PY0
-    src = Image.open(photo_path).convert("RGB").crop(crop)
-    # blurred background
+    src = Image.open(os.path.join(BASE, p["photo"])).convert("RGB").crop(tuple(p["crop"]))
     scale = max(W / src.width, PH / src.height)
     bg = src.resize((int(src.width * scale) + 1, int(src.height * scale) + 1), Image.LANCZOS)
-    bx = (bg.width - W) // 2
-    by = (bg.height - PH) // 2
+    bx, by = (bg.width - W) // 2, (bg.height - PH) // 2
     bg = bg.crop((bx, by, bx + W, by + PH)).filter(ImageFilter.GaussianBlur(26))
     bg = Image.blend(bg, Image.new("RGB", bg.size, NAVY), 0.62)
     canvas.paste(bg, (0, PY0))
 
     ph_h = 646
     ph_w = int(src.width * ph_h / src.height)
+    if ph_w > 940:
+        ph_w = 940
+        ph_h = int(src.height * ph_w / src.width)
     sharp = src.resize((ph_w, ph_h), Image.LANCZOS)
     px = (W - ph_w) // 2
     py = PY0 + (PH - ph_h) // 2
-    # shadow
     sh = Image.new("L", (W, PH), 0)
     ImageDraw.Draw(sh).rounded_rectangle([px, py - PY0 + 14, px + ph_w, py - PY0 + ph_h + 14], radius=30, fill=150)
     sh = sh.filter(ImageFilter.GaussianBlur(18))
     canvas.paste(Image.new("RGB", (W, PH), (0, 0, 0)), (0, PY0), sh)
-    # white frame + photo
     fr = 8
     frame = Image.new("RGB", (ph_w + 2 * fr, ph_h + 2 * fr), WHITE)
     canvas.paste(frame, (px - fr, py - fr), rounded_mask(frame.size, 34))
@@ -99,29 +109,40 @@ def build(photo_path, crop, logo_path, out, eyebrow, line1, line2, colours, moq,
     canvas.paste(vgradient((W, CTA0 - TY0), NAVY, NAVY2), (0, TY0))
     d = ImageDraw.Draw(canvas)
     d.rectangle([60, TY0 + 30, 60 + 70, TY0 + 35], fill=TEAL)
-    draw_spaced(d, (60, TY0 + 50), eyebrow, font("SemiBold", 25), SKY, sp=4)
-    f_h = font("ExtraBold", 76)
-    d.text((58, TY0 + 86), line1, font=f_h, fill=WHITE)
-    d.text((58, TY0 + 168), line2, font=f_h, fill=WHITE)
-    assert f_h.getlength(line1) < W - 120 and f_h.getlength(line2) < W - 120, "headline too wide"
+    draw_spaced(d, (60, TY0 + 50), p["eyebrow"], font("SemiBold", 25), SKY, sp=4)
 
-    # colour chips + MOQ chip
+    size = 76
+    while size > 50:
+        f_h = font("ExtraBold", size)
+        if f_h.getlength(p["line1"]) < W - 120 and f_h.getlength(p["line2"]) < W - 120:
+            break
+        size -= 2
+    d.text((58, TY0 + 86), p["line1"], font=f_h, fill=WHITE)
+    d.text((58, TY0 + 168), p["line2"], font=f_h, fill=WHITE)
+
+    # chips (+ optional MOQ chip)
     f_c = font("SemiBold", 28)
     x = 60
     cy = TY0 + 272
-    for name, rgb in colours:
-        tw = f_c.getlength(name)
-        pw = int(tw + 24 + 24 + 20 + 20)
+    for chip in p["chips"]:
+        label, dot = chip["label"], chip.get("dot")
+        tw = f_c.getlength(label)
+        pw = int(tw + 40 + (36 if dot else 0))
         d.rounded_rectangle([x, cy, x + pw, cy + 52], radius=26, fill=(30, 70, 108), outline=(70, 120, 160), width=2)
-        d.ellipse([x + 18, cy + 14, x + 18 + 24, cy + 14 + 24], fill=rgb, outline=(235, 240, 245), width=2)
-        d.text((x + 18 + 24 + 12, cy + 9), name, font=f_c, fill=WHITE)
+        tx = x + 20
+        if dot:
+            d.ellipse([x + 18, cy + 14, x + 42, cy + 38], fill=tuple(dot), outline=(235, 240, 245), width=2)
+            tx = x + 54
+        d.text((tx, cy + 9), label, font=f_c, fill=WHITE)
         x += pw + 16
-    f_m = font("ExtraBold", 28)
-    mw = int(f_m.getlength(moq) + 48)
-    d.rounded_rectangle([x + 10, cy, x + 10 + mw, cy + 52], radius=26, fill=TEAL)
-    d.text((x + 10 + 24, cy + 9), moq, font=f_m, fill=WHITE)
-    x += 10 + mw
-    assert x < W - 40, f"chips too wide {x}"
+    if p.get("moq"):
+        moq = "MOQ: " + p["moq"]
+        f_m = font("ExtraBold", 28)
+        mw = int(f_m.getlength(moq) + 48)
+        d.rounded_rectangle([x + 10, cy, x + 10 + mw, cy + 52], radius=26, fill=TEAL)
+        d.text((x + 10 + 24, cy + 9), moq, font=f_m, fill=WHITE)
+        x += 10 + mw
+    assert x < W - 40, f"chips too wide: {x}"
 
     # ---------- CTA bar ----------
     bar = Image.new("RGB", (W, H - CTA0))
@@ -131,36 +152,24 @@ def build(photo_path, crop, logo_path, out, eyebrow, line1, line2, colours, moq,
         bd.line([(xx, 0), (xx, bar.height)], fill=tuple(int(BLUE[i] + (TEAL[i] - BLUE[i]) * tt) for i in range(3)))
     canvas.paste(bar, (0, CTA0))
     d = ImageDraw.Draw(canvas)
-    f_l = font("SemiBold", 22)
-    f_p = font("ExtraBold", 52)
-    f_r = font("ExtraBold", 32)
-    wp = spaced_width(phone, f_p, 1)
-    wr = spaced_width(handle, f_r, 0)
-    assert 60 + wp + 40 + wr + 60 <= W, f"CTA too wide {wp} {wr}"
-    draw_spaced(d, (60, CTA0 + 26), cta_label, f_l, (214, 236, 250), sp=3)
-    draw_spaced(d, (60, CTA0 + 58), phone, f_p, WHITE, sp=1)
-    draw_spaced(d, (W - 60, CTA0 + 62), handle, f_r, WHITE, sp=0, anchor="r")
+    f_l, f_p, f_r = font("SemiBold", 22), font("ExtraBold", 52), font("ExtraBold", 32)
+    assert 60 + spaced_width(brand["phone"], f_p, 1) + 40 + spaced_width(brand["handle"], f_r, 0) + 60 <= W
+    draw_spaced(d, (60, CTA0 + 26), brand["cta_label"], f_l, (214, 236, 250), sp=3)
+    draw_spaced(d, (60, CTA0 + 58), brand["phone"], f_p, WHITE, sp=1)
     draw_spaced(d, (W - 60, CTA0 + 26), "FOLLOW US", f_l, (214, 236, 250), sp=3, anchor="r")
+    draw_spaced(d, (W - 60, CTA0 + 62), brand["handle"], f_r, WHITE, sp=0, anchor="r")
 
+    os.makedirs(os.path.dirname(out), exist_ok=True)
     canvas.save(out, "JPEG", quality=92, optimize=True)
-    print("saved", out, canvas.size)
+    return canvas.size
 
 
 if __name__ == "__main__":
-    import os
-
-    BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    build(
-        photo_path=os.path.join(BASE, "products", "square-water-bottle.jpg"),
-        crop=(150, 300, 1200, 1380),
-        logo_path=os.path.join(BASE, "brand", "hellow-export-logo.jpg"),
-        out=os.path.join(BASE, "posts", "2026-12-06-kawai-water-bottle.jpg"),
-        eyebrow="SQUARE DESIGN  •  3 COLOURS",
-        line1="Kawai",
-        line2="Water Bottle",
-        colours=[("Black", (20, 20, 22)), ("White", (250, 250, 250)), ("Pink", (240, 140, 172))],
-        moq="MOQ: 2 CTN",
-        cta_label="CALL FOR WHOLESALE ENQUIRY",
-        phone="+91 90332 62666",
-        handle="@hellow_export",
-    )
+    pid = sys.argv[1]
+    day = sys.argv[2] if len(sys.argv) > 2 else date.today().isoformat()
+    with open(os.path.join(BASE, "catalog.json"), encoding="utf-8") as fh:
+        cat = json.load(fh)
+    prod = next(x for x in cat["products"] if x["id"] == pid)
+    out = os.path.join(BASE, "posts", f"{day}-{pid}.jpg")
+    size = build(prod, cat["brand"], out)
+    print(out, size, os.path.getsize(out), "bytes")

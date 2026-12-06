@@ -1,0 +1,130 @@
+{
+  "brand": {
+    "name": "Hellow Export",
+    "handle": "@hellow_export",
+    "phone": "+91 90332 62666",
+    "cta_label": "CALL FOR WHOLESALE ENQUIRY",
+    "instagram_account_id": "17841472735873977",
+    "metricool_blog_id": "8614036",
+    "image_base_url": "https://raw.githubusercontent.com/hellowexport/hello-export-posts/main/"
+  },
+  "rules": [
+    "Write captions in Hinglish (Roman script), friendly and professional, one clear call to action.",
+    "Use ONLY the facts listed for the product. Never invent capacity, material, BPA-free, leak-proof, price, certificates or brand names.",
+    "Print MOQ only when the product has a moq value. Otherwise say 'MOQ aur rate ke liye call karein'.",
+    "Only products with ready=true are posted. Post each product once; the posted list records what went out."
+  ],
+  "products": [
+    {
+      "id": "kawai-water-bottle",
+      "display_name": "Kawai Water Bottle",
+      "ready": true,
+      "photo": "products/square-water-bottle.jpg",
+      "crop": [150, 300, 1200, 1380],
+      "eyebrow": "SQUARE DESIGN  •  3 COLOURS",
+      "line1": "Kawai",
+      "line2": "Water Bottle",
+      "chips": [
+        {"label": "Black", "dot": [20, 20, 22]},
+        {"label": "White", "dot": [250, 250, 250]},
+        {"label": "Pink", "dot": [240, 140, 172]}
+      ],
+      "moq": "2 CTN",
+      "facts": [
+        "Square bottle design with a colourful sleeve that has clear windows",
+        "Screw cap",
+        "Colours: Black, White, Pink",
+        "MOQ 2 CTN"
+      ],
+      "posted": [
+        {"date": "2026-12-06", "instagram_media_id": "18120152321029020", "facebook_metricool_uuid": "3982917620849461475"}
+      ]
+    },
+    {
+      "id": "steel-lunch-box",
+      "display_name": "Steel Tray Lunch Box",
+      "ready": true,
+      "photo": "products/steel-lunch-box.jpg",
+      "crop": [0, 110, 720, 830],
+      "eyebrow": "3 COMPARTMENTS  •  CLIP LOCK",
+      "line1": "Steel Tray",
+      "line2": "Lunch Box",
+      "chips": [
+        {"label": "Clear Lid"},
+        {"label": "Clip Lock"},
+        {"label": "Navy Blue", "dot": [25, 45, 95]}
+      ],
+      "moq": null,
+      "facts": [
+        "Lunch box with 3 compartments",
+        "Steel food tray inside",
+        "Clear lid",
+        "Yellow clip locks around the lid",
+        "Navy blue body",
+        "OK TESTED sticker on the tray"
+      ],
+      "posted": []
+    },
+    {
+      "id": "puzzle-ball-toy",
+      "display_name": "Colourful Puzzle Ball Toy",
+      "ready": true,
+      "photo": "products/puzzle-ball-toy.jpg",
+      "crop": [0, 40, 1250, 760],
+      "eyebrow": "KIDS TOY  •  3 COLOUR COMBOS",
+      "line1": "Colourful",
+      "line2": "Puzzle Ball Toy",
+      "chips": [
+        {"label": "Yellow / Red", "dot": [245, 200, 30]},
+        {"label": "Green / Blue", "dot": [110, 200, 60]},
+        {"label": "Blue / Green", "dot": [40, 90, 210]}
+      ],
+      "moq": null,
+      "facts": [
+        "Ball-shaped puzzle toy made of interlocking coloured plastic parts",
+        "Metal-looking disc on top",
+        "Three colour combinations: Yellow/Red, Green/Blue, Blue/Green"
+      ],
+      "posted": []
+    },
+    {
+      "id": "jaysuing-super-glue",
+      "display_name": "Jaysuing Universal Super Glue",
+      "ready": true,
+      "photo": "products/jaysuing-super-glue.jpg",
+      "crop": [60, 130, 800, 1180],
+      "eyebrow": "JAYSUING BRAND",
+      "line1": "Universal",
+      "line2": "Super Glue",
+      "chips": [
+        {"label": "Fast Adhesion"},
+        {"label": "Strong Adhesion"},
+        {"label": "Multipurpose"}
+      ],
+      "moq": null,
+      "facts": [
+        "Brand: Jaysuing",
+        "Printed on the box: Universal Super Glue, Fast Adhesion, Strong Adhesion, Multipurpose",
+        "Comes in a small squeeze bottle with a pointed nozzle, packed in a green and white box"
+      ],
+      "posted": []
+    },
+    {
+      "id": "clear-cup-with-bulb",
+      "display_name": "(name not given yet)",
+      "ready": false,
+      "needs": "Ask the owner for the product name, use and MOQ. Do not guess.",
+      "photo": "products/clear-cup-with-bulb.jpg",
+      "crop": [250, 330, 1400, 1300],
+      "eyebrow": "",
+      "line1": "",
+      "line2": "",
+      "chips": [],
+      "moq": null,
+      "facts": [
+        "Clear plastic cup with a light-blue silicone rim and a light-blue squeeze bulb on the side"
+      ],
+      "posted": []
+    }
+  ]
+}
