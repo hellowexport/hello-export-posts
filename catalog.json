@@ -874,6 +874,35 @@
       ],
       "instagram_media_id": "17949127992373107",
       "facebook_metricool_uuid": null
+    },
+    {
+      "date": "2026-12-06",
+      "what": "Injection Moulding steps carousel: 6 slides (make_brand.py mould), Instagram 19:45 + Facebook 19:45",
+      "files": [
+        "posts/2026-12-06-mould-1.jpg",
+        "posts/2026-12-06-mould-2.jpg",
+        "posts/2026-12-06-mould-3.jpg",
+        "posts/2026-12-06-mould-4.jpg",
+        "posts/2026-12-06-mould-5.jpg",
+        "posts/2026-12-06-mould-6.jpg"
+      ],
+      "instagram_media_id": null,
+      "instagram_note": "Scheduled task trig_01ETZ6aTAjM5uogD1mVCsK8N ran OK at 19:45 IST (61 s); the id could not be read because Windsor get_data returned a stale cache (trial plan, no force_refresh)",
+      "facebook_metricool_uuid": "-4307328159619791356",
+      "facebook_status": "PUBLISHED",
+      "facebook_post_id": "1496421543552509_122104280355569336"
+    },
+    {
+      "date": "2026-12-06",
+      "what": "How to order: 1 image (make_brand.py order), Instagram 20:45 + Facebook 20:45",
+      "files": [
+        "posts/2026-12-06-order-1.jpg"
+      ],
+      "instagram_media_id": null,
+      "instagram_note": "Scheduled task trig_01HmWY8k4VDoNL5QecFMbrau ran OK at 20:45 IST (33 s); id not readable, same stale Windsor cache",
+      "facebook_metricool_uuid": "5099435535120745833",
+      "facebook_status": "PUBLISHED",
+      "facebook_post_id": "122104346985569336"
     }
   ]
 }
