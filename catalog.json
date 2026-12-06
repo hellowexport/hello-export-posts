@@ -30,6 +30,11 @@
         {"label": "Pink", "dot": [240, 140, 172]}
       ],
       "moq": "2 CTN",
+      "reel": {
+        "centre": [650, 826],
+        "width": 900,
+        "subtitle": "SQUARE DESIGN  •  BLACK  •  WHITE  •  PINK"
+      },
       "facts": [
         "Square bottle design with a colourful sleeve that has clear windows",
         "Screw cap",
