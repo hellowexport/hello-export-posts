@@ -823,5 +823,20 @@
    "white_bg": true,
    "name_note": "Working name taken from what is visible in the photo. The owner has not given the official name or use yet; rename here if needed."
   }
+ ],
+ "extra_posts": [
+  {
+   "date": "2026-12-06",
+   "what": "Factory carousel: 3 images (machines, building side, building front), owner-supplied",
+   "files": [
+    "posts/2026-12-06-factory-1-machines.jpg",
+    "posts/2026-12-06-factory-2-building-side.jpg",
+    "posts/2026-12-06-factory-3-building-front.jpg"
+   ],
+   "instagram_media_id": "18120934636806246",
+   "facebook_metricool_uuid": "-8622605718292115538",
+   "facebook_scheduled": "2026-12-06T14:36:00+05:30",
+   "linkedin_post_urn": "urn:li:ugcPost:7535266326240661504"
+  }
  ]
 }
