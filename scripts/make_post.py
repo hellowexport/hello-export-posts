@@ -86,22 +86,30 @@ def build(p, brand, out):
     bg = Image.blend(bg, Image.new("RGB", bg.size, NAVY), 0.62)
     canvas.paste(bg, (0, PY0))
 
-    ph_h = 646
-    ph_w = int(src.width * ph_h / src.height)
-    if ph_w > 940:
-        ph_w = 940
-        ph_h = int(src.height * ph_w / src.width)
-    sharp = src.resize((ph_w, ph_h), Image.LANCZOS)
-    px = (W - ph_w) // 2
-    py = PY0 + (PH - ph_h) // 2
-    sh = Image.new("L", (W, PH), 0)
-    ImageDraw.Draw(sh).rounded_rectangle([px, py - PY0 + 14, px + ph_w, py - PY0 + ph_h + 14], radius=30, fill=150)
-    sh = sh.filter(ImageFilter.GaussianBlur(18))
-    canvas.paste(Image.new("RGB", (W, PH), (0, 0, 0)), (0, PY0), sh)
-    fr = 8
-    frame = Image.new("RGB", (ph_w + 2 * fr, ph_h + 2 * fr), WHITE)
-    canvas.paste(frame, (px - fr, py - fr), rounded_mask(frame.size, 34))
-    canvas.paste(sharp, (px, py), rounded_mask(sharp.size, 28))
+    if p.get("white_bg"):
+        # photo already has a clean white background: use a clean white panel, no frame and no blur
+        canvas.paste(Image.new("RGB", (W, PH), WHITE), (0, PY0))
+        sc = min(1000 / src.width, 640 / src.height)
+        iw, ih = int(src.width * sc), int(src.height * sc)
+        canvas.paste(src.resize((iw, ih), Image.LANCZOS), ((W - iw) // 2, PY0 + (PH - ih) // 2))
+        ImageDraw.Draw(canvas).line([(0, PY0), (W, PY0)], fill=(214, 224, 236), width=2)
+    else:
+        ph_h = 646
+        ph_w = int(src.width * ph_h / src.height)
+        if ph_w > 940:
+            ph_w = 940
+            ph_h = int(src.height * ph_w / src.width)
+        sharp = src.resize((ph_w, ph_h), Image.LANCZOS)
+        px = (W - ph_w) // 2
+        py = PY0 + (PH - ph_h) // 2
+        sh = Image.new("L", (W, PH), 0)
+        ImageDraw.Draw(sh).rounded_rectangle([px, py - PY0 + 14, px + ph_w, py - PY0 + ph_h + 14], radius=30, fill=150)
+        sh = sh.filter(ImageFilter.GaussianBlur(18))
+        canvas.paste(Image.new("RGB", (W, PH), (0, 0, 0)), (0, PY0), sh)
+        fr = 8
+        frame = Image.new("RGB", (ph_w + 2 * fr, ph_h + 2 * fr), WHITE)
+        canvas.paste(frame, (px - fr, py - fr), rounded_mask(frame.size, 34))
+        canvas.paste(sharp, (px, py), rounded_mask(sharp.size, 28))
 
     # ---------- text area ----------
     TY0 = PY1
