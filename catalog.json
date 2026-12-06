@@ -77,7 +77,8 @@
      "instagram_media_id": "18120152321029020",
      "facebook_metricool_uuid": "3982917620849461475"
     }
-   ]
+   ],
+   "category": "drinkware"
   },
   {
    "id": "penguin-toothbrush-holder",
@@ -174,7 +175,8 @@
     "Colours: Black, Blue, Pink",
     "Features as given by the owner (reference poster): self-draining hollow bottom, strong adhesive backing, no drilling; holds toothbrush, paste, combs and more; BPA free material; premium quality"
    ],
-   "posted": []
+   "posted": [],
+   "category": "bathroom"
   },
   {
    "id": "steel-lunch-box",
@@ -303,7 +305,8 @@
       9
      ]
     ]
-   }
+   },
+   "category": "kitchen"
   },
   {
    "id": "jaysuing-super-glue",
@@ -416,7 +419,8 @@
      "y": 1050,
      "w": 640
     }
-   }
+   },
+   "category": "hardware"
   },
   {
    "id": "portable-bidet",
@@ -484,7 +488,8 @@
     "Box says: Personal Hygiene Care, Two nozzle! Clean Wherever You Go!",
     "Comes with a spare nozzle cap and a grey drawstring pouch (both shown in the photo)"
    ],
-   "posted": []
+   "posted": [],
+   "category": "personal-care"
   },
   {
    "id": "whale-soap-holder",
@@ -588,7 +593,8 @@
     "The light-blue one has three drain holes in the tray",
     "Features shown on the poster: cute whale design, drain holes, wall mounted, 4 colours"
    ],
-   "posted": []
+   "posted": [],
+   "category": "bathroom"
   },
   {
    "id": "bathroom-shelf-soap-dish",
@@ -656,7 +662,8 @@
     "Soap dishes have a clear adhesive backing pad (visible in the photo)",
     "Sample bottles in the photo are not part of the product; brand names on them were removed"
    ],
-   "posted": []
+   "posted": [],
+   "category": "bathroom"
   },
   {
    "id": "lotus-soap-dish",
@@ -729,7 +736,8 @@
     "Two-layer lotus-flower soap dish in purple on a wall hook with adhesive pad",
     "Features as given by the owner (reference poster): dual layer, hollow drainage design, waterproof premium plastic, adhesive backing with no drilling, modern look"
    ],
-   "posted": []
+   "posted": [],
+   "category": "bathroom"
   },
   {
    "id": "puzzle-ball-toy",
@@ -778,7 +786,8 @@
     "Metal-looking disc on top",
     "Three colour combinations: Yellow/Red, Green/Blue, Blue/Green"
    ],
-   "posted": []
+   "posted": [],
+   "category": "toys"
   },
   {
    "id": "clear-cup-with-bulb",
@@ -821,7 +830,8 @@
    ],
    "posted": [],
    "white_bg": true,
-   "name_note": "Working name taken from what is visible in the photo. The owner has not given the official name or use yet; rename here if needed."
+   "name_note": "Working name taken from what is visible in the photo. The owner has not given the official name or use yet; rename here if needed.",
+   "category": "kitchen"
   }
  ],
  "extra_posts": [
