@@ -829,7 +829,16 @@
         "Metal-looking disc on top",
         "Three colour combinations: Yellow/Red, Green/Blue, Blue/Green"
       ],
-      "posted": [],
+      "posted": [
+        {
+          "date": "2026-12-09",
+          "slot": "evening",
+          "instagram_media_id": "17914401366666684",
+          "facebook_metricool_uuid": "-6567010707257864751",
+          "linkedin_post_id": "urn:li:share:7536404919646429185",
+          "gbp_metricool_uuid": "5466282217570520911"
+        }
+      ],
       "category": "toys",
       "poster": {
         "accent": [
