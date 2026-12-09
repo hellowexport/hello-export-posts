@@ -836,7 +836,9 @@
           "instagram_media_id": "17914401366666684",
           "facebook_metricool_uuid": "-6567010707257864751",
           "linkedin_post_id": "urn:li:share:7536404919646429185",
-          "gbp_metricool_uuid": "5466282217570520911"
+          "gbp_metricool_uuid": "5466282217570520911",
+          "facebook_status": "ERROR: You have reached your Metricool account limit. Not published on Facebook.",
+          "gbp_status": "ERROR: You have reached your Metricool account limit. Not published on Google Business Profile."
         }
       ],
       "category": "toys",
