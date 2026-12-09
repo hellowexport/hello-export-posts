@@ -625,7 +625,16 @@
         "The light-blue one has three drain holes in the tray",
         "Features shown on the poster: cute whale design, drain holes, wall mounted, 4 colours"
       ],
-      "posted": [],
+      "posted": [
+        {
+          "date": "2026-12-09",
+          "slot": "afternoon",
+          "instagram_media_id": "17920176717553660",
+          "facebook_metricool_uuid": "7948277990172477795",
+          "linkedin_post_id": "urn:li:share:7536344455688122368",
+          "gbp_metricool_uuid": "4471715305405303879"
+        }
+      ],
       "category": "bathroom"
     },
     {
