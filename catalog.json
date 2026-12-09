@@ -517,7 +517,8 @@
           "instagram_media_id": "18093749936254804",
           "facebook_metricool_uuid": "-3591201266315932391",
           "linkedin_post_id": "urn:li:share:7536284060801802240",
-          "gbp_metricool_uuid": null
+          "gbp_metricool_uuid": null,
+          "facebook_status": "ERROR: You have reached your Metricool account limit. Not published on Facebook."
         }
       ],
       "category": "personal-care"
