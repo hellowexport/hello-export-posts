@@ -510,7 +510,16 @@
         "Box says: Personal Hygiene Care, Two nozzle! Clean Wherever You Go!",
         "Comes with a spare nozzle cap and a grey drawstring pouch (both shown in the photo)"
       ],
-      "posted": [],
+      "posted": [
+        {
+          "date": "2026-12-09",
+          "slot": "morning",
+          "instagram_media_id": "18093749936254804",
+          "facebook_metricool_uuid": "-3591201266315932391",
+          "linkedin_post_id": "urn:li:share:7536284060801802240",
+          "gbp_metricool_uuid": null
+        }
+      ],
       "category": "personal-care"
     },
     {
