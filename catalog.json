@@ -632,7 +632,9 @@
           "instagram_media_id": "17920176717553660",
           "facebook_metricool_uuid": "7948277990172477795",
           "linkedin_post_id": "urn:li:share:7536344455688122368",
-          "gbp_metricool_uuid": "4471715305405303879"
+          "gbp_metricool_uuid": "4471715305405303879",
+          "facebook_status": "ERROR: You have reached your Metricool account limit. Not published on Facebook.",
+          "gbp_status": "ERROR: You have reached your Metricool account limit. Not published on Google Business Profile."
         }
       ],
       "category": "bathroom"
