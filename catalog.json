@@ -809,7 +809,100 @@
         "Three colour combinations: Yellow/Red, Green/Blue, Blue/Green"
       ],
       "posted": [],
-      "category": "toys"
+      "category": "toys",
+      "poster": {
+        "accent": [
+          214,
+          66,
+          48
+        ],
+        "kicker": "Fun Puzzle Toy",
+        "title": [
+          "Colourful",
+          "Puzzle Ball"
+        ],
+        "title_col": [
+          0,
+          1
+        ],
+        "title_w": 600,
+        "sub": "Round, Bright & Colourful",
+        "perfect_for": {
+          "label": "Stock it for",
+          "items": [
+            "Toy Shops",
+            "Gift Shops",
+            "Online Sellers"
+          ],
+          "y": 1090,
+          "w": 650
+        },
+        "features": [
+          {
+            "icon": "grid",
+            "title": "Interlocking parts",
+            "text": "Coloured plastic parts\nfit into a ball."
+          },
+          {
+            "icon": "sparkle",
+            "title": "Metal-look disc",
+            "text": "Shiny detail on\nthe top."
+          },
+          {
+            "icon": "layers",
+            "title": "3 colour combos",
+            "text": "Yellow/Red, Green/Blue,\nBlue/Green."
+          },
+          {
+            "icon": "box",
+            "title": "Wholesale supply",
+            "text": "Call for MOQ\nand rate."
+          }
+        ],
+        "feat_w": 330,
+        "hero": "products/cutouts/puzzle-ball-toy.png",
+        "hero_box": [
+          492,
+          420,
+          1032,
+          940
+        ],
+        "badge": [
+          "KIDS",
+          "TOY"
+        ],
+        "badge_xy": [
+          965,
+          232
+        ],
+        "swatches": [
+          {
+            "label": "Yellow/Red",
+            "rgb": [
+              245,
+              196,
+              30
+            ]
+          },
+          {
+            "label": "Green/Blue",
+            "rgb": [
+              110,
+              190,
+              60
+            ]
+          },
+          {
+            "label": "Blue/Green",
+            "rgb": [
+              35,
+              90,
+              205
+            ]
+          }
+        ],
+        "swatch_y": 985
+      }
     },
     {
       "id": "clear-cup-with-bulb",
@@ -853,7 +946,63 @@
       "posted": [],
       "white_bg": true,
       "name_note": "Working name taken from what is visible in the photo. The owner has not given the official name or use yet; rename here if needed.",
-      "category": "kitchen"
+      "category": "kitchen",
+      "poster": {
+        "accent": [
+          48,
+          130,
+          142
+        ],
+        "kicker": "Clear & Light Blue",
+        "title": [
+          "Clear Cup with",
+          "Squeeze Bulb"
+        ],
+        "title_col": [
+          0,
+          1
+        ],
+        "title_w": 600,
+        "sub": "Soft Rim, Side Bulb",
+        "features": [
+          {
+            "icon": "sparkle",
+            "title": "Clear body",
+            "text": "See-through\nplastic cup."
+          },
+          {
+            "icon": "layers",
+            "title": "Silicone rim",
+            "text": "Light-blue rim\non the top."
+          },
+          {
+            "icon": "drop",
+            "title": "Squeeze bulb",
+            "text": "Fitted on\nthe side."
+          },
+          {
+            "icon": "box",
+            "title": "Wholesale supply",
+            "text": "Call for MOQ\nand rate."
+          }
+        ],
+        "feat_w": 300,
+        "hero": "products/cutouts/clear-cup-with-bulb.png",
+        "hero_box": [
+          460,
+          430,
+          1040,
+          1000
+        ],
+        "badge": [
+          "CLEAR",
+          "BODY"
+        ],
+        "badge_xy": [
+          965,
+          232
+        ]
+      }
     }
   ],
   "extra_posts": [
