@@ -705,7 +705,16 @@
         "Soap dishes have a clear adhesive backing pad (visible in the photo)",
         "Sample bottles in the photo are not part of the product; brand names on them were removed"
       ],
-      "posted": [],
+      "posted": [
+        {
+          "date": "2026-12-10",
+          "slot": "morning",
+          "instagram_media_id": "18137501579499650",
+          "facebook_metricool_uuid": "6494603731588040077",
+          "linkedin_post_id": "urn:li:share:7536646485279535104",
+          "gbp_metricool_uuid": null
+        }
+      ],
       "category": "bathroom"
     },
     {
