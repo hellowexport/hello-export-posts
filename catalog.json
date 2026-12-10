@@ -993,7 +993,9 @@
           "instagram_media_id": "18379037287243857",
           "facebook_metricool_uuid": "-4609484179907655716",
           "linkedin_post_id": "urn:li:share:7536706877796085761",
-          "gbp_metricool_uuid": "8983068086564506945"
+          "gbp_metricool_uuid": "8983068086564506945",
+          "facebook_status": "ERROR: You have reached your Metricool account limit. Not published on Facebook.",
+          "gbp_status": "ERROR: You have reached your Metricool account limit. Not published on Google Business Profile."
         }
       ],
       "white_bg": true,
