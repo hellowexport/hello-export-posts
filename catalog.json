@@ -712,7 +712,9 @@
           "instagram_media_id": "18137501579499650",
           "facebook_metricool_uuid": "6494603731588040077",
           "linkedin_post_id": "urn:li:share:7536646485279535104",
-          "gbp_metricool_uuid": null
+          "gbp_metricool_uuid": null,
+          "facebook_status": "ERROR: You have reached your Metricool account limit. Not published on Facebook.",
+          "gbp_status": "SKIPPED: a Google post was already scheduled for 10:00 IST (Lotus Dual Layer Soap Dish); that one failed with the Metricool account limit."
         }
       ],
       "category": "bathroom"
