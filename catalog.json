@@ -986,7 +986,16 @@
       "facts": [
         "Clear plastic cup with a light-blue silicone rim and a light-blue squeeze bulb on the side"
       ],
-      "posted": [],
+      "posted": [
+        {
+          "date": "2026-12-10",
+          "slot": "afternoon",
+          "instagram_media_id": "18379037287243857",
+          "facebook_metricool_uuid": "-4609484179907655716",
+          "linkedin_post_id": "urn:li:share:7536706877796085761",
+          "gbp_metricool_uuid": "8983068086564506945"
+        }
+      ],
       "white_bg": true,
       "name_note": "Working name taken from what is visible in the photo. The owner has not given the official name or use yet; rename here if needed.",
       "category": "kitchen",
