@@ -1088,8 +1088,8 @@
           "facebook_metricool_uuid": "-2127418273659074561",
           "linkedin_post_id": "urn:li:share:7537009465909342208",
           "gbp_metricool_uuid": "-946946197751315623",
-          "facebook_status": "ERROR: You have reached your Metricool account limit. Not published on Facebook.",
-          "gbp_status": "ERROR: You have reached your Metricool account limit. Not published on Google Business Profile."
+          "facebook_status": "PUBLISHED 2026-12-11 10:03 IST from Meta Business Suite in the owner's Chrome (Metricool attempt failed with the account limit).",
+          "gbp_status": "NOT PUBLISHED: Metricool account limit; the Google profile also shows as disabled and not publicly visible (seen 2026-12-11)."
         }
       ]
     }
