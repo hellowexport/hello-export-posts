@@ -1068,6 +1068,30 @@
           232
         ]
       }
+    },
+    {
+      "id": "sprouting-jar",
+      "display_name": "Sprouting Jar",
+      "ready": false,
+      "category": "kitchen",
+      "moq": null,
+      "note": "Owner's finished poster, posted on 2026-12-11 on request as a new arrival (phone number and 'Crunchy' spelling corrected). Not a daily-queue product.",
+      "facts": [
+        "Glass sprouting jar with a green strainer lid and lid stand",
+        "Claims given by the owner (poster): wide-mouth jar, lid stand ensures full drainage, simple to use, durable"
+      ],
+      "posted": [
+        {
+          "date": "2026-12-11",
+          "slot": "morning",
+          "instagram_media_id": "18666315919059124",
+          "facebook_metricool_uuid": "-2127418273659074561",
+          "linkedin_post_id": "urn:li:share:7537009465909342208",
+          "gbp_metricool_uuid": "-946946197751315623",
+          "facebook_status": "ERROR: You have reached your Metricool account limit. Not published on Facebook.",
+          "gbp_status": "ERROR: You have reached your Metricool account limit. Not published on Google Business Profile."
+        }
+      ]
     }
   ],
   "extra_posts": [
