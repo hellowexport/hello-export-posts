@@ -1254,6 +1254,17 @@
       "date": "2026-12-13",
       "what": "Special post withdrawn on the owner's instruction. Do not repost; make no named-customer post unless the owner asks again.",
       "files": []
+    },
+    {
+      "date": "2026-12-17",
+      "what": "Portable Bidet 500 ML video (owner's own 20 s clip, 1280x720, owner asked to post on all platforms). Caption from catalog facts only. Instagram label 'AI info' set because the clip looks AI-generated.",
+      "files": [
+        "posts/2026-12-17-portable-bidet-video.mp4"
+      ],
+      "instagram_media_id": "18200331352398523",
+      "linkedin_post_id": "urn:li:ugcPost:7539190768289312768",
+      "facebook_metricool_uuid": "5752994976994115604",
+      "facebook_status": "ERROR: You have reached your Metricool account limit. Not published on Facebook (checked 10:33 IST). Needs Page connected in Windsor.ai (facebook_organic) or a manual post."
     }
   ]
 }
