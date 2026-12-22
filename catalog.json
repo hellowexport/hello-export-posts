@@ -1265,6 +1265,18 @@
       "linkedin_post_id": "urn:li:ugcPost:7539190768289312768",
       "facebook_metricool_uuid": "5752994976994115604",
       "facebook_status": "ERROR: You have reached your Metricool account limit. Not published on Facebook (checked 10:33 IST). Needs Page connected in Windsor.ai (facebook_organic) or a manual post."
+    },
+    {
+      "date": "2026-12-22",
+      "what": "Stock planning poster (make_stockplan.py): new year stock planning, 3 steps. Draft approved by the owner in chat on 2026-12-22, then published on Instagram and LinkedIn.",
+      "files": [
+        "posts/2026-12-22-stock-planning.jpg"
+      ],
+      "instagram_media_id": "18153488956577328",
+      "linkedin_post_id": "urn:li:share:7540996571069435904",
+      "facebook_metricool_uuid": "-3930458344591899799",
+      "facebook_scheduled": "2026-12-22T10:04:00+05:30",
+      "facebook_status": "ERROR: You have reached your Metricool account limit (checked 10:06 IST). Not published on Facebook. Needs Page connected in Windsor.ai (facebook_organic) or a manual post from Meta Business Suite."
     }
   ]
 }
