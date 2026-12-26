@@ -261,6 +261,12 @@
           "instagram_media_id": "18399969586161150",
           "linkedin_post_id": "urn:li:share:7537873526716956672",
           "note": "owner asked to remove this re-post (delete by hand); queued again, 2 a day (queue.json)"
+        },
+        {
+          "date": "2026-12-26",
+          "file": "posts/2026-12-26-w-steel-lunch-box.jpg",
+          "instagram_media_id": "18133179625849349",
+          "linkedin_post_id": "urn:li:share:7542568454986371072"
         }
       ],
       "white_bg": true,
