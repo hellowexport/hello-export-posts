@@ -961,6 +961,13 @@
           "instagram_media_id": "17919005181476968",
           "linkedin_post_id": "urn:li:share:7537873987088035840",
           "note": "owner asked to remove this re-post (delete by hand); queued again, 2 a day (queue.json)"
+        },
+        {
+          "date": "2026-12-28",
+          "design": "w",
+          "file": "posts/2026-12-28-w-puzzle-ball-toy.jpg",
+          "instagram_media_id": "17877060030646965",
+          "linkedin_post_id": "urn:li:share:7543293180092530689"
         }
       ],
       "category": "toys",
